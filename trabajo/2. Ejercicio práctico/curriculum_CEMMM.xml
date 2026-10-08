@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CEMMM:curriculum xmlns:CEMMM="CEMMM">
+  <CEMMM:datos_personales>
+    <CEMMM:nombre>Cesar Enrique Medang</CEMMM:nombre>
+    <CEMMM:apellidos>Mico Mbasogo</CEMMM:apellidos>
+	<CEMMM:emails>
+		<CEMMM:trabajo>cesarmbasogo@gmail.com</CEMMM:trabajo>
+		<CEMMM:personal>chrismabasogo@gmail.com</CEMMM:personal>
+	</CEMMM:emails>
+  </CEMMM:datos_personales>
+  <CEMMM:experiencia>
+	<CEMMM:empresa>Amazon</CEMMM:empresa>
+	<CEMMM:cargo>Repartidor</CEMMM:cargo>
+	<CEMMM:inicio>2026-09</CEMMM:inicio>
+	<CEMMM:final>Actualmente</CEMMM:final>
+  </CEMMM:experiencia>
+  <CEMMM:formacion>
+	<CEMMM:centro>CEAC</CEMMM:centro>
+	<CEMMM:titulación>Administración de sistemas informáticos en red</CEMMM:titulación>
+	<CEMMM:inicio>2026-09</CEMMM:inicio>
+	<CEMMM:final>en curso</CEMMM:final>
+  </CEMMM:formacion>
+  <CEMMM:habilidadesTecnicas>
+	<CEMMM:habilidad>XML</CEMMM:habilidad>
+	<CEMMM:habilidad>JSON</CEMMM:habilidad>
+	<CEMMM:habilidad>Markdown</CEMMM:habilidad>
+	<CEMMM:habilidad>Batch (.bat)</CEMMM:habilidad>
+	<CEMMM:habilidad>PowerShell</CEMMM:habilidad>
+  </CEMMM:habilidadesTecnicas>
+  <CEMMM:idiomas>
+	<CEMMM:idioma>Español</CEMMM:idioma>
+	<CEMMM:nivel>Nativo</CEMMM:nivel>
+	<CEMMM:idioma>Inglés</CEMMM:idioma>
+	<CEMMM:nivel>Intermedio</CEMMM:nivel>
+  </CEMMM:idiomas>
+</CEMMM:curriculum>
